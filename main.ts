@@ -32,7 +32,7 @@ const BPS = 10_000n;
 
 /** Tier-1 entry: a launch is clean enough to buy once. */
 const T1_MAX_AGE = 6;
-const T1_MIN_REAL_SOL = 5 * SOL;
+const T1_MIN_REAL_SOL = 5n * SOL;
 const T1_MIN_BUYERS = 3;
 const T1_MAX_BUYERS = 3;
 const T1_MAX_DEV_BUY = (25n * SOL) / 10n;
@@ -46,7 +46,7 @@ const T1_MIN_BUY = 5_000_000n;
 const T2_TARGET_ROUND_TRIPS = 30;
 const T2_WINDOW_SECONDS = 21_600;
 const T2_MIN_BUYERS = 2;
-const T2_MIN_REAL_SOL = 1 * SOL;
+const T2_MIN_REAL_SOL = 1n * SOL;
 const T2_MAX_AGE = 6;
 const T2_STAKE = 10_000_000n;
 
